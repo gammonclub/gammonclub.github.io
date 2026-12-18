@@ -1,0 +1,91 @@
+---
+title: GammonClub Privacy Policy
+---
+
+# GammonClub Privacy Policy
+
+Last updated: December 18, 2026
+
+## Who we are
+
+GammonClub is a backgammon app for iPhone, run by Laila Khosrowshahi. This policy explains what the app collects, why, and the choices you have. It covers the GammonClub app, including test versions shared through Apple's TestFlight.
+
+The short version: we collect only what is needed to give you an account and keep your game record. We don't show ads, sell your data or track you across other apps and websites.
+
+## What we collect
+
+You can play against the bots and take lessons without an account. When you create one, we collect:
+
+| Information | Why | Who can see it |
+| --- | --- | --- |
+| Phone number | To sign you in with a code sent by text message | Only you and us |
+| Username | To identify your account | Other players can check whether a name is taken |
+| Game record: wins, losses, gammons, streaks, your last 10 results | To show your stats on your profile | Only you |
+| Profile photo, if you add one | To show on your profile | Any signed-in player who has its link |
+| Account ID and sign-up date | To link your information to your account | Only you and us |
+
+**Profile photos** are shrunk to 512 × 512 pixels on your phone before upload. This also removes the photo's location and camera details. The camera is used only when you choose to take a profile photo.
+
+**Collected automatically when you sign in:** our sign-in provider, Google Firebase, receives your IP address and basic device information, and a device token from Apple that confirms the request comes from the real app. These are used to send the code and to prevent abuse. If that check can't finish, you may see a short web check (reCAPTCHA) run by Google.
+
+**Stays on your phone, never sent to us:** your settings (such as appearance and board style), lesson progress, and which tips you've already seen.
+
+**We don't collect** your name, email address, contacts, location, or what you do in other apps. The app has no advertising and no analytics.
+
+## How we use it
+
+We use your information only to run GammonClub:
+
+- Sign you in and keep your account secure
+- Show your username, photo and game record in the app
+- Prevent abuse, such as fake accounts or text-message fraud
+- Fix problems you report to us
+
+We don't make automated decisions about you.
+
+**Legal bases (for players in the EU and UK):** we use your information to provide the service you asked for (performance of a contract), and to keep the app safe from abuse (our legitimate interest). Adding a profile photo is optional, and you can remove it at any time.
+
+## Who we share it with
+
+We don't sell or rent your information, or share it with advertisers. We use two service providers, who handle it on our behalf:
+
+| Provider | What it does for GammonClub | Their privacy information |
+| --- | --- | --- |
+| Google (Firebase) | Sign-in by text message, the database for accounts and game records, storage for profile photos | [Firebase privacy and security](https://firebase.google.com/support/privacy) |
+| Apple | Delivers the silent notification used to confirm sign-in requests; TestFlight shares crash reports and feedback you choose to send | [Apple privacy policy](https://www.apple.com/legal/privacy/) |
+
+We may also disclose information if the law requires it, or to protect players and the app from fraud or abuse. If GammonClub is ever sold or transferred, your information would move with it under this policy, and we'd tell you first.
+
+## Where it's stored and for how long
+
+Your information is stored on Google's servers in the United States. If you live outside the US, including in the EU, it is transferred there; Google protects such transfers with the European Commission's Standard Contractual Clauses.
+
+We keep your information while you have an account. When you delete your account, we delete your photo, game record, username and sign-in straight away. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
+
+## Your choices and rights
+
+- **Delete your account** in the app: Profile → Settings (gear icon) → Delete account. This removes everything listed above.
+- **Change or remove your profile photo** at any time: Profile → Edit profile.
+- **Ask us** for a copy of your information, or to correct or delete it, by emailing lailakhos.apps@gmail.com. We'll reply within 30 days.
+
+**EU and UK players** also have the right to object to our use of your information, to restrict it, and to receive it in a portable format. You can complain to your data protection authority; in France, that's the [CNIL](https://www.cnil.fr/en).
+
+## Children
+
+Accounts are for people aged 13 or older, or older where local law requires it (15 in France). We don't knowingly collect information from younger children. If you believe a child has made an account, email us and we'll delete it.
+
+## Security
+
+Your information travels over encrypted connections. Database rules limit each player to their own record, and only you can change your photo. No system is perfectly secure, so we can't guarantee absolute security.
+
+## Changes to this policy
+
+We'll update the date at the top when this policy changes. For important changes, we'll tell you in the app before they take effect.
+
+## Contact
+
+Laila Khosrowshahi
+
+Email: lailakhos.apps@gmail.com
+
+[Terms of Use](terms)
