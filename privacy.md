@@ -4,7 +4,7 @@ title: GammonClub Privacy Policy
 
 # GammonClub Privacy Policy
 
-Last updated: December 18, 2026
+Last updated: December 22, 2026
 
 ## Who we are
 
@@ -22,9 +22,12 @@ You can play against the bots and take lessons without an account. When you crea
 | Username | To identify your account | Other players can check whether a name is taken |
 | Game record: wins, losses, gammons, streaks, your last 10 results | To show your stats on your profile | Only you |
 | Profile photo, if you add one | To show on your profile | Any signed-in player who has its link |
+| Friends and friend requests, if you use friends | To let you add friends and answer their requests | A request: you and the other player. Your friends list: only you |
 | Account ID and sign-up date | To link your information to your account | Only you and us |
 
 **Profile photos** are shrunk to 512 × 512 pixels on your phone before upload. This also removes the photo's location and camera details. The camera is used only when you choose to take a profile photo.
+
+**Your friend card:** if you use friends, other players can find you by typing your exact username. They see your card: your username and profile photo, nothing else. Your stats and phone number are never on it, and no one can browse or list every player.
 
 **Collected automatically when you sign in:** our sign-in provider, Google Firebase, receives your IP address and basic device information, and a device token from Apple that confirms the request comes from the real app. These are used to send the code and to prevent abuse. If that check can't finish, you may see a short web check (reCAPTCHA) run by Google.
 
@@ -38,6 +41,7 @@ We use your information only to run GammonClub:
 
 - Sign you in and keep your account secure
 - Show your username, photo and game record in the app
+- Let you find friends by username and send, accept or decline friend requests
 - Prevent abuse, such as fake accounts or text-message fraud
 - Fix problems you report to us
 
@@ -60,7 +64,7 @@ We may also disclose information if the law requires it, or to protect players a
 
 Your information is stored on Google's servers in the United States. If you live outside the US, including in the EU, it is transferred there; Google protects such transfers with the European Commission's Standard Contractual Clauses.
 
-We keep your information while you have an account. When you delete your account, we delete your photo, game record, username and sign-in straight away. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
+We keep your information while you have an account. When you delete your account, we delete your photo, game record, username, friend card, friends and friend requests, and sign-in straight away. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
 
 ## Your choices and rights
 
