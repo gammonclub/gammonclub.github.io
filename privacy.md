@@ -4,7 +4,7 @@ title: GammonClub Privacy Policy
 
 # GammonClub Privacy Policy
 
-Last updated: December 22, 2026
+Last updated: December 24, 2026
 
 ## Who we are
 
@@ -20,9 +20,10 @@ You can play against the bots and take lessons without an account. When you crea
 | --- | --- | --- |
 | Phone number | To sign you in with a code sent by text message | Only you and us |
 | Username | To identify your account | Other players can check whether a name is taken |
-| Game record: wins, losses, gammons, streaks, your last 10 results | To show your stats on your profile | Only you |
+| Game record, for games against bots and friends: wins, losses, gammons, points, streaks, your last 10 results | To show your stats on your profile | Only you |
 | Profile photo, if you add one | To show on your profile | Any signed-in player who has its link |
 | Friends and friend requests, if you use friends | To let you add friends and answer their requests | A request: you and the other player. Your friends list: only you |
+| Games with friends, if you play them: who played, the dice, the moves and the result | To run the game, show you your friend's last move and keep your game record | You and the friend you're playing |
 | Account ID and sign-up date | To link your information to your account | Only you and us |
 
 **Profile photos** are shrunk to 512 × 512 pixels on your phone before upload. This also removes the photo's location and camera details. The camera is used only when you choose to take a profile photo.
@@ -42,6 +43,7 @@ We use your information only to run GammonClub:
 - Sign you in and keep your account secure
 - Show your username, photo and game record in the app
 - Let you find friends by username and send, accept or decline friend requests
+- Run your games with friends: roll the dice, check the moves and show both players the game
 - Prevent abuse, such as fake accounts or text-message fraud
 - Fix problems you report to us
 
@@ -64,7 +66,7 @@ We may also disclose information if the law requires it, or to protect players a
 
 Your information is stored on Google's servers in the United States. If you live outside the US, including in the EU, it is transferred there; Google protects such transfers with the European Commission's Standard Contractual Clauses.
 
-We keep your information while you have an account. When you delete your account, we delete your photo, game record, username, friend card, friends and friend requests, and sign-in straight away. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
+We keep your information while you have an account. When you delete your account, we delete your photo, game record, username, friend card, friends and friend requests, and sign-in straight away. We also delete your games with friends. If you're in the middle of one, it ends with no winner, and we delete it once the other player has seen that. Your friends keep their own win and loss totals, which don't name you. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
 
 ## Your choices and rights
 
@@ -80,7 +82,7 @@ Accounts are for people aged 13 or older, or older where local law requires it (
 
 ## Security
 
-Your information travels over encrypted connections. Database rules limit each player to their own record, and only you can change your photo. No system is perfectly secure, so we can't guarantee absolute security.
+Your information travels over encrypted connections. Database rules limit each player to their own record and the games they're in, and only you can change your photo. No system is perfectly secure, so we can't guarantee absolute security.
 
 ## Changes to this policy
 
