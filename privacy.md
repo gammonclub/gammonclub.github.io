@@ -24,11 +24,14 @@ You can play against the bots and take lessons without an account. When you crea
 | Profile photo, if you add one | To show on your profile | Any signed-in player who has its link |
 | Friends and friend requests, if you use friends | To let you add friends and answer their requests | A request: you and the other player. Your friends list: only you |
 | Games with friends, if you play them: who played, the dice, the moves and the result | To run the game, show you your friend's last move and keep your game record | You and the friend you're playing |
+| Notification address for each phone, if you turn notifications on | To tell you about your friends, their requests and your games with them | Only you and us |
 | Account ID and sign-up date | To link your information to your account | Only you and us |
 
 **Profile photos** are shrunk to 512 × 512 pixels on your phone before upload. This also removes the photo's location and camera details. The camera is used only when you choose to take a profile photo.
 
 **Your friend card:** if you use friends, other players can find you by typing your exact username. They see your card: your username and profile photo, nothing else. Your stats and phone number are never on it, and no one can browse or list every player.
+
+**Notifications:** they're off until you turn them on. Each one shows your friend's username, their photo if they have one, and a short message, such as the dice they rolled. Google and Apple deliver them to your phone.
 
 **Collected automatically when you sign in:** our sign-in provider, Google Firebase, receives your IP address and basic device information, and a device token from Apple that confirms the request comes from the real app. These are used to send the code and to prevent abuse. If that check can't finish, you may see a short web check (reCAPTCHA) run by Google.
 
@@ -44,6 +47,7 @@ We use your information only to run GammonClub:
 - Show your username, photo and game record in the app
 - Let you find friends by username and send, accept or decline friend requests
 - Run your games with friends: roll the dice, check the moves and show both players the game
+- Send you notifications about friends and games, if you turn them on
 - Prevent abuse, such as fake accounts or text-message fraud
 - Fix problems you report to us
 
@@ -57,8 +61,8 @@ We don't sell or rent your information, or share it with advertisers. We use two
 
 | Provider | What it does for GammonClub | Their privacy information |
 | --- | --- | --- |
-| Google (Firebase) | Sign-in by text message, the database for accounts and game records, storage for profile photos | [Firebase privacy and security](https://firebase.google.com/support/privacy) |
-| Apple | Delivers the silent notification used to confirm sign-in requests; TestFlight shares crash reports and feedback you choose to send | [Apple privacy policy](https://www.apple.com/legal/privacy/) |
+| Google (Firebase) | Sign-in by text message, the database for accounts and game records, storage for profile photos, and sending notifications | [Firebase privacy and security](https://firebase.google.com/support/privacy) |
+| Apple | Delivers notifications, including the silent one used to confirm sign-in requests; TestFlight shares crash reports and feedback you choose to send | [Apple privacy policy](https://www.apple.com/legal/privacy/) |
 
 We may also disclose information if the law requires it, or to protect players and the app from fraud or abuse. If GammonClub is ever sold or transferred, your information would move with it under this policy, and we'd tell you first.
 
@@ -66,12 +70,13 @@ We may also disclose information if the law requires it, or to protect players a
 
 Your information is stored on Google's servers in the United States. If you live outside the US, including in the EU, it is transferred there; Google protects such transfers with the European Commission's Standard Contractual Clauses.
 
-We keep your information while you have an account. When you delete your account, we delete your photo, game record, username, friend card, friends and friend requests, and sign-in straight away. We also delete your games with friends. If you're in the middle of one, it ends with no winner, and we delete it once the other player has seen that. Your friends keep their own win and loss totals, which don't name you. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
+We keep your information while you have an account. When you delete your account, we delete your photo, game record, username, friend card, friends and friend requests, and sign-in straight away. We also delete your games with friends. If you're in the middle of one, it ends with no winner, and we delete it once the other player has seen that. Your friends keep their own win and loss totals, which don't name you. If you turn notifications off in the app or sign out, that phone's address stops working as soon as the app is online. We delete our copy the next time we try to use it, or when you delete your account. Copies in our daily backups are erased within 7 days. Sign-in logs kept by Google are deleted on Google's own schedule.
 
 ## Your choices and rights
 
 - **Delete your account** in the app: Profile → Settings (gear icon) → Delete account. This removes everything listed above.
 - **Change or remove your profile photo** at any time: Profile → Edit profile.
+- **Turn notifications on or off** at any time: Profile → Settings (gear icon) → Notifications.
 - **Ask us** for a copy of your information, or to correct or delete it, by emailing lailakhos.apps@gmail.com. We'll reply within 30 days.
 
 **EU and UK players** also have the right to object to our use of your information, to restrict it, and to receive it in a portable format. You can complain to your data protection authority; in France, that's the [CNIL](https://www.cnil.fr/en).
