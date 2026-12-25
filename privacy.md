@@ -35,9 +35,11 @@ You can play against the bots and take lessons without an account. When you crea
 
 **Collected automatically when you sign in:** our sign-in provider, Google Firebase, receives your IP address and basic device information, and a device token from Apple that confirms the request comes from the real app. These are used to send the code and to prevent abuse. If that check can't finish, you may see a short web check (reCAPTCHA) run by Google.
 
+**Technical information:** the Google Firebase tools built into the app also send Google some technical details, such as your phone model, language, time zone, and iOS and app versions. Google uses them to run its services and measure how well they work. We don't link them to your account.
+
 **Stays on your phone, never sent to us:** your settings (such as appearance and board style), lesson progress, and which tips you've already seen.
 
-**We don't collect** your name, email address, contacts, location, or what you do in other apps. The app has no advertising and no analytics.
+**We don't collect** your name, email address, your phone's contacts, location, or what you do in other apps. The app has no advertising, and we don't use analytics to study how you play.
 
 ## How we use it
 
