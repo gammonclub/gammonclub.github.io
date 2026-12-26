@@ -4,7 +4,7 @@ title: GammonClub Privacy Policy
 
 # GammonClub Privacy Policy
 
-Last updated: December 24, 2026
+Last updated: December 26, 2026
 
 ## Who we are
 
@@ -20,7 +20,7 @@ You can play against the bots and take lessons without an account. When you crea
 | --- | --- | --- |
 | Phone number | To sign you in with a code sent by text message | Only you and us |
 | Username | To identify your account | Other players can check whether a name is taken |
-| Game record, for games against bots and friends: wins, losses, gammons, points, streaks, your last 10 results | To show your stats on your profile | Only you |
+| Game record, for games against bots and friends: wins, losses, gammons, points, streaks, your last 10 results | To show your stats on your profile, to you and your friends | You and your friends |
 | Profile photo, if you add one | To show on your profile | Any signed-in player who has its link |
 | Friends and friend requests, if you use friends | To let you add friends and answer their requests | A request: you and the other player. Your friends list: only you |
 | Games with friends, if you play them: who played, the dice, the moves and the result | To run the game, show you your friend's last move and keep your game record | You and the friend you're playing |
@@ -29,7 +29,7 @@ You can play against the bots and take lessons without an account. When you crea
 
 **Profile photos** are shrunk to 512 × 512 pixels on your phone before upload. This also removes the photo's location and camera details. The camera is used only when you choose to take a profile photo.
 
-**Your friend card:** if you use friends, other players can find you by typing your exact username. They see your card: your username and profile photo, nothing else. Your stats and phone number are never on it, and no one can browse or list every player.
+**Your friend card:** if you use friends, other players can find you by typing your exact username. They see your card: your username and profile photo, nothing else. Your stats and phone number are never on it, and no one can browse or list every player. Once you're friends, you can also see each other's stats. This stops if either of you removes the other. Removing a friend in the middle of a game ends it with no winner.
 
 **Notifications:** they're off until you turn them on. Each one shows your friend's username, their photo if they have one, and a short message, such as the dice they rolled. Google and Apple deliver them to your phone.
 
@@ -46,7 +46,7 @@ You can play against the bots and take lessons without an account. When you crea
 We use your information only to run GammonClub:
 
 - Sign you in and keep your account secure
-- Show your username, photo and game record in the app
+- Show your username, photo and game record in the app, and show your stats to your friends
 - Let you find friends by username and send, accept or decline friend requests
 - Run your games with friends: roll the dice, check the moves and show both players the game
 - Send you notifications about friends and games, if you turn them on
@@ -89,7 +89,7 @@ Accounts are for people aged 13 or older, or older where local law requires it (
 
 ## Security
 
-Your information travels over encrypted connections. Database rules limit each player to their own record and the games they're in, and only you can change your photo. No system is perfectly secure, so we can't guarantee absolute security.
+Your information travels over encrypted connections. Database rules limit each player to their own record and the games they're in, and only you can change your photo. Friends' stats are only given out by our server, after it checks that you're friends. No system is perfectly secure, so we can't guarantee absolute security.
 
 ## Changes to this policy
 
